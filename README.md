@@ -1,7 +1,7 @@
 # Hi 👋, I'm Yuri Shoihet
 ### Senior Full-stack Developer | 13+ Years of Experience
 
-Senior Engineer со специализацией на проектировании и разработке сложных **ETL, POS и CRM систем**. Мой опыт объединяет глубокую техническую экспертизу и умение выстраивать эффективную коммуникацию с заказчиками для создания продуктов, решающих реальные бизнес-задачи.
+Senior Engineer specializing in the design and development of complex ETL, POS, and CRM systems. My background combines deep technical expertise with the ability to establish effective communication with stakeholders to build products that solve real-world business challenges.
 
 ---
 
