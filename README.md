@@ -49,6 +49,7 @@ Senior Engineer со специализацией на проектирован�
 ---
 
 ### 📊 GitHub Stats
-![Yuri's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=hirurg-lybitel\&show_icons=true\&theme=radical\&show=prs_merged,prs_merged_percentage)
+![Yuri's GitHub stats](https://github-readme-stats-fast-pink.vercel.app/api?username=hirurg-lybitel\&show_icons=true\&theme=radical\&show=prs_merged,prs_merged_percentage)
 
-![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hirurg-lybitel\&layout=compact\&theme=radical)
+![Top Langs](https://github-readme-stats-fast-pink.vercel.app/api/top-langs/?username=hirurg-lybitel\&layout=compact\&theme=radical)
+
