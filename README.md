@@ -17,6 +17,7 @@ Senior Engineer со специализацией на проектирован�
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white")
 
 **Backend & DB**
+![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?&logo=NestJS&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
@@ -25,8 +26,12 @@ Senior Engineer со специализацией на проектирован�
 
 **Tools & Infrastructure**
 ![Turborepo](https://img.shields.io/badge/-Turborepo-EF4444?style=flat&logo=turborepo&logoColor=white)
+![NX](https://img.shields.io/badge/-Nx-143055?style=flat&logo=nx&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=Docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Electon](https://img.shields.io/badge/-Electron-47848F?style=flat&logo=electron&logoColor=white)
+![OpenAI SDK](https://img.shields.io/badge/-OpenAI-0081A5?style=flat&logo=openaigym&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
 
 ---
 
