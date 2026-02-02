@@ -36,7 +36,7 @@ Senior Engineer со специализацией на проектирован�
 ---
 
 ### 🚀 Focus & Learning
-- 🧠 **Current focus:** Deep diving into **Next.js SSR/ISR** and performance optimization.
+- 🧠 **Current focus:** Deep diving into integration AI tools to apps.
 - 🏗 **Architecture:** Designing scalable microservices and data processing pipelines.
 - 🌍 **Location:** Based in Europe.
 
