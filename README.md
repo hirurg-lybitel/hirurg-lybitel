@@ -2,6 +2,8 @@
 
 I'm a senior full-stack engineer based in Europe. I've spent 13+ years building point-of-sale systems, CRM software, and ETL pipelines. These days I'm especially interested in how AI tools can work with the databases businesses already use.
 
+Most of my projects are in private repositories. Here are a few I can share publicly.
+
 ## Selected projects
 
 ### MCP-Nexus
